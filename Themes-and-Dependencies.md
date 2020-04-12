@@ -1,4 +1,4 @@
-Lighthouse: Dependencies
+LightHouse: Dependencies
 ===
 
 ## Are there any dependencies I need to install?
