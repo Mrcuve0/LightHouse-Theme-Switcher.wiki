@@ -9,7 +9,7 @@ Of course all the medical advice to take regular breaks is valid and worth way t
 
 During the day I prefer a light theme (my screens are all opaque and often close to a window or a light source, making it unsuitable for dark themes). In the evening, on the other hand, the advantages of a dark theme are obvious: less visual fatigue and, above all, easier to fall asleep.
 
-Hence, observing my habits, I discovered that every day, always at about the same time in the evening, I switched from my [Aritim-Light theme](https://github.com/Mrcuve0/Aritim-Light) to my [Aritim-Dark theme](https://github.com/Mrcuve0/Aritim-Dark)).
+Hence, observing my habits, I discovered that every day, always at about the same time in the evening, I switched from my [Aritim-Light theme](https://github.com/Mrcuve0/Aritim-Light) to my [Aritim-Dark theme](https://github.com/Mrcuve0/Aritim-Dark).
 Considering that every time I had to go to `System Settings` and change all the settings, I asked myself: why not automate the whole process?
 
 ## So, **LightHouse** can switch automatically your theme on KDE Plasma?
