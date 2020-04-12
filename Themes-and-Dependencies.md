@@ -24,5 +24,21 @@ Also
 Sometimes `Global Themes`, if not correctly configured by the original author, can lead to graphical discrepancies (for example: a color palette may not be applied correctly or the author may forgot to complete the theme etc...)
 It may happen, therefore, that the problem is not of **LightHouse** but of the theme to be applied.
 
+## What about the Wallpapers?
 
-***
+**LightHouse** can also modify the wallpaper at the same time as it applies a new theme. 
+Often, the wallpapers associated with a specific theme are installed at the same time you install a `Global Theme`.
+
+You can still choose any personal image to apply, the only limit is your imagination!
+
+## What about the Konsole profile/theme?
+
+**LightHouse** can also change the default theme applied to `Konsole`, the KDE Plasma terminal.
+
+To install a new theme, follow these steps:
+1) Open `Konsole`
+2) Now click in the main menu bar `Settings` --> `Manage profiles` and create a new profile by clicking on `New`.
+
+![Konsole](Lighthouse-Theme-Switcher/screenshots/wiki/Konsole.png)
+
+3) Reach the `Appearance` tab and donwload a new color scheme by clicking on the `Get New` button.
