@@ -39,8 +39,8 @@ To install a new theme, follow these steps:
 1) Open `Konsole`
 2) Now click in the main menu bar `Settings` --> `Manage profiles` and create a new profile by clicking on `New`.
 
-![Konsole](https://raw.githubusercontent.com/Mrcuve0/Lighthouse-Theme-Switcher/master/screenshots/wiki/Konsole2.png)
+![Konsole](https://raw.githubusercontent.com/Mrcuve0/Lighthouse-Theme-Switcher/master/screenshots/wiki/Konsole.png)
 
 3) Reach the `Appearance` tab and download a new color scheme by clicking on the `Get New` button.
 
-![Konsole2](https://raw.githubusercontent.com/Mrcuve0/Lighthouse-Theme-Switcher/master/screenshots/wiki/Konsole.png)
+![Konsole2](https://raw.githubusercontent.com/Mrcuve0/Lighthouse-Theme-Switcher/master/screenshots/wiki/Konsole2.png)
