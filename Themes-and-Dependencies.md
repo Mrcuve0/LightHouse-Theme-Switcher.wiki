@@ -12,7 +12,7 @@ In order to use **LightHouse** fully you will need to have some theme to apply. 
 
 Otherwise you can go to the `System Settings` and download new ones you like:
 
-![SystemSettings](Lighthouse-Theme-Switcher/screenshots/wiki/SystemSettings.png)
+![SystemSettings](https://raw.githubusercontent.com/Mrcuve0/Lighthouse-Theme-Switcher/master/screenshots/wiki/SystemSettings.png)
 
 > **WARNING!**
 Make sure you download the so called "`Global Themes`".
@@ -39,6 +39,8 @@ To install a new theme, follow these steps:
 1) Open `Konsole`
 2) Now click in the main menu bar `Settings` --> `Manage profiles` and create a new profile by clicking on `New`.
 
-![Konsole](/screenshots/wiki/Konsole.png)
+![Konsole](https://raw.githubusercontent.com/Mrcuve0/Lighthouse-Theme-Switcher/master/screenshots/wiki/Konsole2.png)
 
-3) Reach the `Appearance` tab and donwload a new color scheme by clicking on the `Get New` button.
+3) Reach the `Appearance` tab and download a new color scheme by clicking on the `Get New` button.
+
+![Konsole2](https://raw.githubusercontent.com/Mrcuve0/Lighthouse-Theme-Switcher/master/screenshots/wiki/Konsole.png)
