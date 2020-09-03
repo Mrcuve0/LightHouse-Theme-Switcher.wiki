@@ -30,8 +30,11 @@ Start from the right-hand side of this page: you'll find everything you need, in
 #### Check out the **FAQs** at the bottom of the list: 
 If you've encountered a problem, you'll probably find a solution there.
 
-Last but not least, **LightHouse** is in a very early stage of development and may be definitely affected by small bugs here and there. 
-In case you find some bugs, please open an Issue from the top bar and help me to understand your problem: remember to include as much information as possible, it's absolutely not easy to find problems in someone else's PC, believe me :). 
+## Are there bugs?
+
+Last but not least, **LightHouse**, _although perfectly usable on a daily-basis_, is in a early stage of development and may be definitely affected by small bugs here and there. 
+
+In case you find some bugs, [please open an Issue](https://github.com/Mrcuve0/LightHouse-Theme-Switcher/issues/new/choose) and help me understanding your problem: remember to include as much information as possible!
 
 
 
