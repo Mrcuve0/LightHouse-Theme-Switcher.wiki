@@ -1,20 +1,18 @@
-Welcome to the **Lighthouse**-Theme-Switcher wiki!
+Welcome to the **Lighthouse** wiki!
 ===
 
-## Why **LightHouse** Theme Switcher?
+## What's **LightHouse** Theme Switcher?
 
-Since I spend most of my day in front of my laptop screen (for study/work but also for leisure), I have always had the need to try to relieve the strain on my eyes. 
+**LightHouse** allows you to automatically apply your favorite themes (system-wide) according to the time of day. 
+You can, for example, set it to automatically change from a light theme to a dark theme in the evening, or vice versa in the morning.
 
-Of course all the medical advice to take regular breaks is valid and worth way to alleviate the issue. But why not also act directly on the cause of the problem?
+#### With **LightHouse** you are in control! 
 
-During the day I prefer a light theme (my screens are all opaque and often close to a window or a light source, making it unsuitable for dark themes). In the evening, on the other hand, the advantages of a dark theme are obvious: less visual fatigue and, above all, easier to fall asleep.
-
-Hence, observing my habits, I discovered that every day, always at about the same time in the evening, I switched from my [Aritim-Light theme](https://github.com/Mrcuve0/Aritim-Light) to my [Aritim-Dark theme](https://github.com/Mrcuve0/Aritim-Dark).
-Considering that every time I had to go to `System Settings` and change all the settings, I asked myself: why not automate the whole process?
+Given the extreme simplicity, **Lighthouse** gives carte blanche to your imagination, allowing you to accomplish even your finer customizations.
 
 ## So, **LightHouse** can switch automatically your theme on KDE Plasma?
 
-Exactly. Obviously to do this you need to have two different themes that you would like to see applied during your day. You can download them from the `System Settings` or from the [KDE Store](https://store.kde.org). They don't necessarily have to match (light and dark), you can choose what you want to apply, according to your preferences, of course.
+Exactly. To do this you need to have (at least) two different themes that you would like to see applied during your day. You can download them from the `System Settings` section offered by your KDE Plasma's distribution, or from the [KDE Store](https://store.kde.org). They don't necessarily have to match (light and dark), you can choose what you want to apply, according to your preferences, of course.
 
 ## Is there anything else **LightHouse** can do?
 
