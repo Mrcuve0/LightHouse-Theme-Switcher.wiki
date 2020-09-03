@@ -3,14 +3,13 @@ LightHouse: Dependencies
 
 ## Are there any dependencies I need to install?
 
-Currently, **LightHouse** does not use particular third-party libraries to operate.
-You just need `python3`, which you will most likely already have in your PC: many distros already have `python3` pre-installed.
+You just need `python3`, which you will most likely already have in your PC: many distros already provide it pre-installed.
 
 ## What about the themes?
 
-In order to use **LightHouse** fully you will need to have some theme to apply. You can use for example _Breeze_ and _Breeze Dark_, the two default KDE Plasma themes.
+Whenever invoking **LightHouse**, you must tell it which `Global Theme` it should apply. You can use for example _Breeze_ and _Breeze Dark_, the two default KDE Plasma themes.
 
-Otherwise you can go to the `System Settings` and download new ones you like:
+Or you can go to the `System Settings` and download new ones you like:
 
 ![SystemSettings](https://raw.githubusercontent.com/Mrcuve0/Lighthouse-Theme-Switcher/master/screenshots/wiki/SystemSettings.png)
 
@@ -31,7 +30,7 @@ Often, the wallpapers associated with a specific theme are installed at the same
 
 You can still choose any personal image to apply, the only limit is your imagination!
 
-## What about the Konsole profile/theme?
+## What about Konsole's profile/theme?
 
 **LightHouse** can also change the default theme applied to `Konsole`, the KDE Plasma terminal.
 
