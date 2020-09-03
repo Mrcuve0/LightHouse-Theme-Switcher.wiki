@@ -24,11 +24,14 @@ Simply put, no one is excluded!
 
 ## Ok, this sounds great, where do I start?
 
-#### Start from the **Table of Contents of the wiki** on the right-hand side of this page: you'll find everything you need.
+#### **Table of Contents of the wiki** 
+Start from the right-hand side of this page: you'll find everything you need, including installation and set up.
 
 #### Check out the **FAQs** at the bottom of the list: 
-If you've encountered a problem here you'll probably find a match for it.
+If you've encountered a problem, you'll probably find a solution there.
 
-Last but not least, **LightHouse** is in a very early stage of development and is definitely affected by small bugs here and there. However, it is currently working and I test it every day on my personal PC, you can trust me. 
+Last but not least, **LightHouse** is in a very early stage of development and may be definitely affected by small bugs here and there. 
 In case you find some bugs, please open an Issue from the top bar and help me to understand your problem: remember to include as much information as possible, it's absolutely not easy to find problems in someone else's PC, believe me :). 
+
+
 
