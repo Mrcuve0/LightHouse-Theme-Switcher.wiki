@@ -2,8 +2,15 @@ LightHouse: How to install it?
 ===
 
 ## Installation
-To "install" LightHouse go to the [Releases section](https://github.com/Mrcuve0/LightHouse-Theme-Switcher/releases) and download the source code.
+To "install" LightHouse go to the [Releases section](https://github.com/Mrcuve0/LightHouse-Theme-Switcher/releases) and download the latest `LightHouse.py` script.
 
-The script will be probably downloaded in the `/home/$USER/Downloads/` folder. You can move it anywhere you want.
-Once downloaded, assuming you have downloaded some `Global Themes` and already have some material (themes, Konsole profiles, wallpaper) you want to apply, we just need to modify the script to point to the correct theme.
+The script will be probably downloaded in the `/home/<your_username>/Downloads/` folder. You can place it anywhere you want.
+
+
+> **WARNING!**
+Remember that **LightHouse** consists of a simple Python script! If you accidentally remove/delete the `LightHouse.py` script nothing will work anymore!
+
+Once downloaded, assuming you already know what `Global Themes` you'd like to apply (or other components like _Konsole_ profiles, wallpapers etc.) we just need to tell the script what theme we want to apply.
+
+Follow the next section to discover how to.
 
