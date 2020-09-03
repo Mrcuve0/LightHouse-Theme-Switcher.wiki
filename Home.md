@@ -1,1 +1,1 @@
-Welcome to the LightHouse-Theme-Switcher wiki!
+Welcome to the **LightHouse** wiki!
