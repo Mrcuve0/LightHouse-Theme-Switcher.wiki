@@ -11,14 +11,30 @@ The `LightHouse.py` script can now be launched by simply issuing the following c
 The script will issue a system notification and an error message on terminal: we must specify some arguments on the command line!
 
 ## How to correctly launch the script
-The script needs the following arguments:
 
-`./LightHouse.py <PLASMA_THEME_NAME> <GTK_THEME> <WALLPAPER_FILENAME>`
+The script needs to be feeded with some arguments indicating, for example, the names of the themes to be applied and/or the name of the wallpaper to be applied.
 
+The following `man` page can be obtained by running `./LightHouse.py --help`:
 ```
-<PLASMA_THEME_NAME>  : corresponds to the name of the `Global Theme` you want to be applied
+--- LightHouse Help Page ---
+
+        -h,     --help:                                 Open this help page
+        -p,     --plasma = PLASMA_GLOBAL_THEME:         Apply Plasma Global Theme
+        -g,     --gtk = GTK_THEME:                      Apply GTKTheme
+        -w=,    --wallpaper = WALLPAPER:                Apply Wallpaper (indicate /path/to/file)
+        -k,     --konsole = KONSOLE_PROFILE:            Apply Konsole Profile
+
+--- LightHouse Help Page ---
+```
+
+All the arguments are optional, providing a good degree of freedom for the end user. At least one argument, however, should be provided: no modification is done to the system otherwise!
+
+Here a deeper explanation for the UPPERCASE arguments above:
+```
+<PLASMA_THEME_NAME>  : corresponds to the name of the `Global Theme` you want to be applied (see next section)
 <GTK_THEME>          : corresponds to the name of the GTK3 theme you want to be applied
-<WALLPAPER_FILENAME> : corresponds to the name of the file you want to be applied
+<WALLPAPER>          : corresponds to the path (and filename) pointing to the file you want to be applied (see example below)
+<KONSOLE_PROFILE>    : corresponds to the name of the `Konsole` profile you want to be applied
 ```
 
 > **WARNING!**
@@ -35,20 +51,7 @@ If it appears, then you now have the official name of the theme, to be passed as
 
 If it doesn't appear on the list, then you'll probably have to reinstall again the theme as explained in the `Themes and Dependencies` section of this Wiki.
 
-## Where do I place the Wallpaper in order to be detected by **LightHouse**?
-
-The wallpapers must be placed according to the following path:
-
-`/home/$USER/Pictures/Wallpapers/PLASMA_THEME_NAME/`
-
-Where `PLASMA_THEME_NAME` is a folder whose name must correspond to the theme name we want to apply
-
-## What about the Konsole Theme/Profile?
-The Konsole Profile/Theme name is automatically inferred by the script, hence we don't need to pass it as a command line argument. 
-> **WARNING!**
-To do that, we MUST call our Konsole Profile with the exact same name of the `Global Theme` we want to apply. If the global theme is called `Aritim-Light_DEV` then the Konsole Profile MUST be called `Aritim-Light_DEV`.
-
-## Example
+## Example --> TO BE REVIEWED!!!
 As an example, I'll show you the configuration I use every day:
 
 #### Light Theme Configuration
