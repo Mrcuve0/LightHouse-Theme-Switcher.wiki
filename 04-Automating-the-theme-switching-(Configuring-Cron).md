@@ -31,9 +31,9 @@ Here's an example of the single task-related time configuration:
 
 To help you, here's an example of commands:
 
-`/bin/python3 /home/$USER/folder/path/to/LightHouse.py Aritim-Dark_DEV Aritim-Dark-GTK dunes_NIGHT.jpg`
+`/bin/python3 /home/$USER/folder/path/to/LightHouse.py -p Aritim-Dark_DEV -g Aritim-Dark-GTK -w /home/sem/Pictures/Wallpapers/Aritim-Dark_DEV/sky_NIGHT2.png -k Aritim-Dark_DEV`
 
-`/bin/python3 /home/$USER/folder/path/to/LightHouse.py Aritim-Light_DEV Aritim-Light-GTK dunes_DAY.jpg`
+`/bin/python3 /home/$USER/folder/path/to/LightHouse.py -p Aritim-Light_DEV -g Aritim-Light-GTK -w /home/sem/Pictures/Wallpapers/Aritim-Light_DEV/clouds2_DAY.jpg -k Aritim-Light_DEV`
 
 ## Configuring `cron` environment variables
 
