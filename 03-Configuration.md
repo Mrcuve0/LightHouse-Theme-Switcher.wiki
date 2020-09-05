@@ -38,7 +38,7 @@ Here a deeper explanation for the UPPERCASE arguments above:
 ```
 
 > **WARNING!**
-**LightHouse** only needs the names of the themes and the wallpapers to be applied: the locations and paths will be handled automatically.
+All the arguments are optional, hence the following example configurations are all valid:
 
 ## What is the correct name of the `Global Theme` I want to apply?
 To check what is the correct name to be passed as an argument to **LightHouse** please enter the following command on a terminal:
@@ -51,23 +51,27 @@ If it appears, then you now have the official name of the theme, to be passed as
 
 If it doesn't appear on the list, then you'll probably have to reinstall again the theme as explained in the `Themes and Dependencies` section of this Wiki.
 
-## Example --> TO BE REVIEWED!!!
+## Example
 As an example, I'll show you the configuration I use every day:
 
 #### Light Theme Configuration
 Assuming the following:
-* `Aritim-Light_DEV` is the name of the `Global Theme` I want to apply (what we previously called <PLASMA_THEME_NAME>)
+* `Aritim-Light_DEV` is the name of the `Global Theme` I want to apply (what we previously called <PLASMA_GLOBAL_THEME>)
 * `Aritim-Light-GTK` is the name of the GTK3 theme I want to apply (what we previously called <GTK_THEME>)
-* `dunes_DAY.jpg` is the name of the wallpaper I want to apply, which is placed in the 
+* `/home/$USER/Pictures/Wallpapers/Aritim-Light_DEV/clouds2_DAY.jpg` is the name and location of the wallpaper I want to apply (what we previously called <WALLPAPER>)
+* `Aritim-Light_DEV` is the Konsole Profile name (what we previously called <KONSOLE_PROFILE>)
 
-`/home/$USER/Pictures/Wallpapers/Aritim-Light_DEV/` folder.
-* The Konsole Profile name is inferred automatically, hence there's no need to pass it as an argument and will be internally handled by the script
+This is the command needed to launch **LightHouse** and change all these components in a single shot:
+
+`./LightHouse.py -p Aritim-Light_DEV -g Aritim-Light-GTK -w /home/$USER/Pictures/Wallpapers/Aritim-Light_DEV/clouds2_DAY.jpg -k Aritim-Light_DEV`
 
 #### Dark Theme Configuration
 Assuming the following:
 * `Aritim-Dark_DEV` is the name of the `Global Theme` I want to apply (what we previously called <PLASMA_THEME_NAME>)
 * `Aritim-Dark-GTK` is the name of the GTK3 theme I want to apply (what we previously called <GTK_THEME>)
-* `dunes_NIGHT.jpg` is the name of the wallpaper I want to apply, which is placed in the 
+* `/home/$USER/Pictures/Wallpapers/Aritim-Dark_DEV/sky_NIGHT2.png` is the name and location of the wallpaper I want to apply (what we previously called <WALLPAPER>)
+* `Aritim-Dark_DEV` is the Konsole Profile name (what we previously called <KONSOLE_PROFILE>)
 
-`/home/$USER/Pictures/Wallpapers/Aritim-Dark_DEV/` folder.
-* The Konsole Profile name is inferred automatically, hence there's no need to pass it as an argument and will be internally handled by the script
+This is the command needed to launch **LightHouse** and change all these components in a single shot:
+
+`./LightHouse.py -p Aritim-Dark_DEV -g Aritim-Dark-GTK -w /home/$USER/Pictures/Wallpapers/Aritim-Dark_DEV/sky_NIGHT2.png -k Aritim-Dark_DEV `
