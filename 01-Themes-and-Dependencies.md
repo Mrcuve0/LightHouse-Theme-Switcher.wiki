@@ -3,7 +3,13 @@ LightHouse: Dependencies
 
 ## Are there any dependencies I need to install?
 
-You just need `python3`, which you will most likely already have in your PC: many distros already provide it pre-installed.
+You need `python3`, which you will most likely already have in your PC: many distros already provide it pre-installed.
+
+> LightHouse has been tested with both Python3.8 and Python3.9.
+
+You will also need the package `dbus-python`. Download it using your distro's package manager (`apt`, `pacman`, `zypper` etc.)
+
+> On OpenSUSE Tumbleweed, you can get is by issuing `sudo zypper in python38-dbus-python` (for Python3.8).
 
 ## What about the themes?
 
